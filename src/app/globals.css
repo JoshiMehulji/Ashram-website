@@ -24,3 +24,105 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.guru-swiper .swiper-slide:not(.swiper-slide-active) {
+  filter: blur(4px);
+  opacity: 0.35;
+  transform: scale(0.88);
+}
+
+.guru-swiper .swiper-slide-active {
+  filter: blur(0);
+  opacity: 1;
+  transform: scale(1);
+  z-index: 2;
+}
+
+
+/* Main Carousel */
+.guru-swiper {
+  overflow: visible;
+  padding-top: 20px;
+  padding-bottom: 55px;
+}
+
+.guru-swiper .swiper-slide {
+  height: auto;
+  filter: blur(4px);
+  opacity: 0.3;
+  transform: scale(0.88);
+  transition: all 0.5s ease;
+  pointer-events: none;
+}
+
+.guru-swiper .swiper-slide-active {
+  filter: blur(0);
+  opacity: 1;
+  transform: scale(1);
+  z-index: 5;
+  pointer-events: auto;
+}
+
+/* Fixed Card Height */
+.guru-card {
+  width: 100%;
+  height: clamp(390px, calc(100svh - 410px), 480px);
+  box-shadow: 0 20px 60px rgba(91, 53, 20, 0.12);
+}
+
+.guru-card-grid {
+  display: grid;
+  grid-template-columns: 42% 58%;
+  grid-template-rows: minmax(0, 1fr);
+  height: 100%;
+  min-height: 0;
+}
+
+/* Image Panel */
+.guru-image-panel {
+  min-height: 0;
+  background: linear-gradient(
+    145deg,
+    #faedda 0%,
+    #f4dfbd 50%,
+    #e9c99d 100%
+  );
+}
+
+/* Information Panel */
+.guru-info-panel {
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  padding: clamp(20px, 3vw, 42px);
+}
+
+/* Mobile Responsive */
+@media (max-width: 767px) {
+  .guru-card {
+    height: auto;
+  }
+
+  .guru-card-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: 300px auto;
+  }
+
+  .guru-image-panel {
+    min-height: 300px;
+  }
+
+  .guru-info-panel {
+    padding: 24px;
+  }
+
+  .guru-info-panel h3 {
+    font-size: 26px;
+  }
+
+  .guru-swiper .swiper-slide {
+    filter: blur(2px);
+    opacity: 0.4;
+  }
+}
+
