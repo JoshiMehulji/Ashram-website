@@ -75,7 +75,7 @@ export default function ProgramsSection() {
             }}
             breakpoints={{
               0: {
-                slidesPerView: 1.1,
+                slidesPerView: 1,
                 spaceBetween: 10,
               },
               768: {
@@ -133,7 +133,7 @@ export default function ProgramsSection() {
                       </div>
 
                       {/* Dates */}
-                      <div className="grid grid-cols-2 gap-3 mb-5">
+                      <div className={`grid gap-3 mb-5 ${program.Mahasamadhi ? "grid-cols-2" : ""}`}>
                         <div className="bg-[#fff7eb] border border-[#efdfc8] rounded-2xl p-4">
                           <div className="flex items-center gap-2 mb-2">
                             <CalendarDays
@@ -145,11 +145,11 @@ export default function ProgramsSection() {
                             </span>
                           </div>
                           <p className="text-lg font-bold text-[#49301f]">
-                            {program.Birth || "Coming soon"}
+                            {program.Birth || "-"}
                           </p>
                         </div>
 
-                        <div className="bg-[#fff7eb] border border-[#efdfc8] rounded-2xl p-4">
+                        {program.Mahasamadhi && <div className="bg-[#fff7eb] border border-[#efdfc8] rounded-2xl p-4">
                           <div className="flex items-center gap-2 mb-2">
                             <Flower2 size={18} className="text-orange-700" />
                             <span className="text-[10px] uppercase tracking-widest font-bold text-[#987b60]">
@@ -157,9 +157,9 @@ export default function ProgramsSection() {
                             </span>
                           </div>
                           <p className="text-lg font-bold text-[#49301f]">
-                            {program.Mahasamadhi || "Coming soon"}
+                            {program.Mahasamadhi || "-"}
                           </p>
-                        </div>
+                        </div>}
                       </div>
 
                       {/* Description */}

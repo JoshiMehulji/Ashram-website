@@ -119,7 +119,9 @@ body {
   .guru-info-panel h3 {
     font-size: 26px;
   }
+}
 
+@media (min-width: 480px) and (max-width: 767px) {
   .guru-swiper .swiper-slide {
     filter: blur(2px);
     opacity: 0.4;

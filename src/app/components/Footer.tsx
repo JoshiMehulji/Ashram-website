@@ -182,7 +182,7 @@ export default function Footer() {
                       aria-label={social.name}
                       className="group flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/5 transition-all duration-300 hover:-translate-y-1 hover:border-[#c8873c] hover:bg-[#c8873c]"
                     >
-                      <Image src={social.icon} alt={social.name} width={20} height={20} className="h-5 w-5 text-[#33271E]/70 transition-colors group-hover:text-[#33271E]" />
+                      <Image src={social.icon} alt={social.name} width={50} height={50} className="h-5 w-5 text-[#33271E]/70 transition-colors group-hover:text-[#33271E]" />
                     </a>
                   );
                 })}
