@@ -106,7 +106,7 @@ export default function Footer() {
 
         <div className="mx-auto max-w-7xl px-6 py-16 lg:px-10">
 
-          <div className="grid grid-cols-1 gap-14 lg:grid-cols-[1.2fr_0.8fr_1.2fr]">
+          <div className="grid grid-cols-1 gap-14 lg:grid-cols-2">
 
 
             {/* ========================================
@@ -196,7 +196,7 @@ export default function Footer() {
                 FORMS
             ========================================= */}
 
-            <div>
+            {/* <div>
 
               <p className="mb-2 text-xs font-semibold uppercase tracking-[0.25em] text-[#d79a51]">
                 Connect
@@ -235,7 +235,7 @@ export default function Footer() {
 
               </div>
 
-            </div>
+            </div> */}
 
 
             {/* ========================================

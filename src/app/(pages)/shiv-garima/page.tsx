@@ -170,7 +170,7 @@ export default function ShivGarimaPage() {
           {/* Year cards */}
           <div className="grid gap-7 sm:grid-cols-2 lg:grid-cols-4">
 
-            {pdfLinks.map((year, index) => (
+            {pdfLinks.sort((a:any, b:any) => b.title - a.title).map((year, index) => (
               <article
                 key={year.title}
                 className="group relative overflow-hidden rounded-3xl border border-[#eadcc9] bg-white p-7 shadow-[0_8px_30px_rgba(65,43,25,0.04)] transition-all duration-500 hover:-translate-y-2 hover:border-[#d5b58e] hover:shadow-[0_20px_45px_rgba(65,43,25,0.12)]"

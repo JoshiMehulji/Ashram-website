@@ -134,12 +134,12 @@ export default function Header() {
               aria-label="Kashi Shivpuri Ashram Home"
             >
               <Image
-                src="/assets/svg/logo.svg"
+                src="/assets/images/Shivpuri-logo.png"
                 width={165}
                 height={68}
                 alt="Kashi Shivpuri Ashram"
                 priority
-                className="w-[125px] sm:w-[145px] lg:w-[165px] h-auto object-contain"
+                className="w-[125px] sm:w-[145px] lg:w-[165px] h-[60px] object-contain"
               />
             </Link>
 

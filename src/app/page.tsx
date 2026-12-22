@@ -1,3 +1,4 @@
+import AboutAshram from "./components/AboutAshram";
 import EventsSection from "./components/EventsSection";
 import HeroSection from "./components/HeroSection";
 import NewsletterSection from "./components/NewsletterSection";
@@ -9,6 +10,7 @@ export default function Home() {
   return (
     <main>
       <HeroSection />
+      <AboutAshram />
       {/* <WisdomSection /> */}
       <ProgramsSection />
       <QuoteSection />
